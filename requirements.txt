@@ -1,0 +1,7 @@
+google-play-scraper==1.2.7
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+sastrawi==1.0.1
+joblib==1.4.2
+tqdm==4.66.5
